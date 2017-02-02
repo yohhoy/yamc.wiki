@@ -1,0 +1,26 @@
+`sizeof(Mutex)` list for `yamc::*` mutex types on each 64bit platform.
+
+Type|Linux|OSX|Win|
+----|----:|--:|--:|
+`spin::mutex`|4|4|4
+`spin_weak::mutex`|4|4|4
+`spin_ttas::mutex`|4|4|4
+`checked::mutex`|96|120|160
+`checked::timed_mutex`|96|120|160
+`checked::recursive_mutex`|104|128|168
+`checked::recursive_timed_mutex`|104|128|168
+`checked::shared_mutex`|128|152|200
+`checked::shared_timed_mutex`|128|152|200
+`fair::mutex`|104|128|168
+`fair::recursive_mutex`|120|144|184
+`fair::timed_mutex`|120|144|184
+`fair::recursive_timed_mutex`|136|160|200
+`alternate::recursive_mutex`|56|80|96
+`alternate::timed_mutex`|96|144|160
+`alternate::recursive_timed_mutex`|104|160|168
+`alternate::shared_mutex`|96|120|160
+`alternate::shared_timed_mutex`|96|120|160
+`alternate::basic_shared_mutex<rwlock::ReaderPrefer>`|96|120|160
+`alternate::basic_shared_mutex<rwlock::WriterPrefer>`|104|128|168
+`alternate::basic_shared_timed_mutex<rwlock::ReaderPrefer>`|96|120|160
+`alternate::basic_shared_timed_mutex<rwlock::WriterPrefer>`|104|128|168
