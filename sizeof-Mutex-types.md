@@ -24,3 +24,12 @@ Type|Linux|OS X|Windows|
 `alternate::basic_shared_mutex<rwlock::WriterPrefer>`|104|128|168
 `alternate::basic_shared_timed_mutex<rwlock::ReaderPrefer>`|96|120|160
 `alternate::basic_shared_timed_mutex<rwlock::WriterPrefer>`|104|128|168
+
+`sizeof(Mutex)` list of C++ Standard Library:
+
+Type|Linux|OS X|Windows|
+----|----:|---:|------:|
+`std::mutex`|40|64|80
+`std::timed_mutex`|40|120|160
+`std::recursive_mutex`|40|64|80
+`std::recursive_timed_mutex`|40|128|160
