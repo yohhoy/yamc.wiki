@@ -1,7 +1,7 @@
-`sizeof(Mutex)` list for `yamc::*` mutex types on each 64bit platform.
+`sizeof(Mutex)` list for `yamc::*` mutex types on each 64bit platform. (Debug build)
 
-Type|Linux|OSX|Win|
-----|----:|--:|--:|
+Type|Linux|OS X|Windows|
+----|----:|---:|------:|
 `spin::mutex`|4|4|4
 `spin_weak::mutex`|4|4|4
 `spin_ttas::mutex`|4|4|4
