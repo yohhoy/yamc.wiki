@@ -15,6 +15,8 @@ Type|Linux|OS X|Windows|
 `fair::recursive_mutex`|120|144|184
 `fair::timed_mutex`|120|144|184
 `fair::recursive_timed_mutex`|136|160|200
+`fair::shared_mutex`|136|160|200
+`fair::shared_timed_mutex`|136|160|200
 `alternate::recursive_mutex`|56|80|96
 `alternate::timed_mutex`|96|144|160
 `alternate::recursive_timed_mutex`|104|160|168
