@@ -1,3 +1,6 @@
+## Graph
+![perf_rwlock-win-4c8t](wiki/image/perf_rwlock-win-4c8t.png)
+
 ## Environment
 - CPU: Intel Core i7-2600 3.4GHz (4core/8thread)
 - Mem: 8.0 GB
