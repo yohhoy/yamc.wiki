@@ -1,5 +1,6 @@
+Measured with [commit 1a1f2d5](https://github.com/yohhoy/yamc/blob/1a1f2d5169e9887914ab550e4f927343a531357d/tests/perf_rwlock.cpp)
+
 # Result #1
-## Graph
 ![perf_rwlock-win-4c8t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-win-4c8t.png)
 
 ## Environment
@@ -59,7 +60,6 @@
 ```
 
 # Result #2
-## Graph
 ![perf_rwlock-mac-2c4t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-mac-2c4t.png)
 
 ## Environment
