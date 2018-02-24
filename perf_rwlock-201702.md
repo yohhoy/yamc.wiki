@@ -1,7 +1,7 @@
 Measured with [commit 1a1f2d5](https://github.com/yohhoy/yamc/blob/1a1f2d5169e9887914ab550e4f927343a531357d/tests/perf_rwlock.cpp)
 
 # Result #1
-![perf_rwlock-win-4c8t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-win-4c8t.png)
+![perf_rwlock-201702-win4c8t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-201702-win4c8t.png)
 
 ## Environment
 - CPU: Intel Core i7-2600 3.4GHz (4core/8thread)
@@ -60,7 +60,7 @@ Measured with [commit 1a1f2d5](https://github.com/yohhoy/yamc/blob/1a1f2d5169e98
 ```
 
 # Result #2
-![perf_rwlock-mac-2c4t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-mac-2c4t.png)
+![perf_rwlock-201702-mac2c4t](https://raw.githubusercontent.com/wiki/yohhoy/yamc/image/perf_rwlock-201702-mac2c4t.png)
 
 ## Environment
 - CPU: Intel Core i5 4250U 1.3GHz (2core/4thread)
