@@ -35,3 +35,15 @@ Type|Linux|OS X|Windows|
 `std::timed_mutex`|40|120|160
 `std::recursive_mutex`|40|64|80
 `std::recursive_timed_mutex`|40|128|160
+
+`sizeof(Mutex)` list for Platform-specific types:
+Type|Linux|masOC|Windows|
+----|----:|----:|------:|
+`posix::native_mutex`|40|64|
+`posix::native_recursive_mutex`|40|64|
+`posix::rwlock`|56|200|
+`posix::spinlock`|4||
+`apple::unfair_lock`||4|
+`win::native_mutex`|||8
+`win::critical_section`|||40
+`win::slim_rwlock`|||8
